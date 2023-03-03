@@ -8,15 +8,13 @@
 </div>
 <br>
 
-2. El sketch 
-```python
-sensor_atmosferico
-```
+2. El sketch ```python sensor_atmosferico``` arroja lecturas de temperatura y presión en formato ```(Presión,Temperatura)```. Los datos se almacenan en la variable payload, que se construye con la función ```sprintf```: 
+
 ```python
 s = "Python syntax highlighting"
 print s
 ```
-arroja lecturas de temperatura y presión en formato ```(Presión,Temperatura)```. Los datos se almacenan en la variable payload, que se construye con la función ```sprintf```: 
+
 <br>
  
 
