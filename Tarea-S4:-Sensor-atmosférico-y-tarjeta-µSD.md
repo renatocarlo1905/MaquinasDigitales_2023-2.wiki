@@ -10,5 +10,7 @@
 <br>
 <div align="center">
    <img width="700" alt="Sensor_atm" src="https://user-images.githubusercontent.com/78717389/222646545-526c4341-bd4b-4aec-a64f-83e526b721a6.png">
+<br>
+<img width="700" alt="Sensor_atm_plotter" src="https://user-images.githubusercontent.com/78717389/222646775-2d827863-8bd8-4d03-ab4d-4843d3162f73.png">
 </div>
 <br>
