@@ -8,6 +8,7 @@
 <br>
 2. El sketch ```sensor_atmosferico``` arroja lecturas de temperatura y presión en formato ```(Presión,Temperatura)```. Los datos se almacenan en la variable payload, que se construye con la función ```sprintf```: 
 <br>
+<br>
 <div align="center">
    <img width="700" alt="Sensor_atm" src="https://user-images.githubusercontent.com/78717389/222646545-526c4341-bd4b-4aec-a64f-83e526b721a6.png">
 <br>
