@@ -6,7 +6,7 @@
    <img width="700" alt="Wire_scan" src="https://user-images.githubusercontent.com/78717389/222645499-1c153b5a-5cd6-4154-9220-c1cec704a0d9.png">
 </div>
 <br>
-2. El sketch ```sensor_atmosferico``` arroja lecturas de temperatura y presión en formato ```(Presión,Temperatura)```. Los datos se almacenan en la variable payload, que se construye con la función ```sprintf```: 
+2. El sketch ```sensor``` y ```wire_scan``` arroja lecturas de temperatura y presión en formato ```(Presión,Temperatura)```. Los datos se almacenan en la variable payload, que se construye con la función ```sprintf```: 
 <br>
 <br>
 <div align="center">
