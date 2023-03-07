@@ -33,7 +33,6 @@ Conexiones del sensor atmosférico y del lector de tarjetas µSD:
 
 <div align="center">
 ![IMAGE 2023-03-07 15:39:01](https://user-images.githubusercontent.com/78717389/223558905-be83f33b-b63b-44e3-89e2-743214b5901c.jpg)
-<br>
 
 ![IMAGE 2023-03-07 15:39:06](https://user-images.githubusercontent.com/78717389/223558928-fc742a51-be3d-4b79-a00d-2e46e6136b13.jpg)
 </div>
@@ -45,14 +44,10 @@ Principalmente se debe al número de pines del lector de tarjetas uSD y del sens
 
 # Lector de tarjetas
 
-<div align="center"><br>
-![IMAGE 2023-03-07 15:45:13](https://user-images.githubusercontent.com/78717389/223560114-b3e7f030-5d01-4de5-aec4-3c9178202c95.jpg)
-<br>
+<div align="center">
+![IMAGE 2023-03-07 15:51:18](https://user-images.githubusercontent.com/78717389/223561370-9c6d2f03-492e-4c1f-84a1-0bde978be984.jpg)
 
 https://user-images.githubusercontent.com/78717389/223560160-520bcaa3-c860-40df-b797-1ce1dedd132a.mp4 
-<br>
 
 <img width="1399" alt="Screen Shot 2023-03-07 at 15 30 56" src="https://user-images.githubusercontent.com/78717389/223560295-fbbb9a14-aa60-48a2-9ad1-df1a80b62f01.png"> <br>
-
-
 </div>
