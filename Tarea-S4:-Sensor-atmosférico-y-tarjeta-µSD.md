@@ -45,7 +45,7 @@ Principalmente se debe al número de pines del lector de tarjetas uSD y del sens
 # Lector de tarjetas
 
 <div align="center">
-![IMAGE 2023-03-07 15:51:18](https://user-images.githubusercontent.com/78717389/223561370-9c6d2f03-492e-4c1f-84a1-0bde978be984.jpg)
+<img width="1399" alt="Screen Shot 2023-03-07 at 15 30 56" src="https://user-images.githubusercontent.com/78717389/223561586-a994b31d-d3bb-495a-acbd-f3a421384ca3.jpeg"> 
 
 https://user-images.githubusercontent.com/78717389/223560160-520bcaa3-c860-40df-b797-1ce1dedd132a.mp4 
 
