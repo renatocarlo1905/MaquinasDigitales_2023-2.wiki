@@ -33,6 +33,7 @@ Conexiones del sensor atmosférico y del lector de tarjetas µSD:
 
 <div align="center">
 <img width="700" alt="Conexión sensor atmosférico" src="https://user-images.githubusercontent.com/78717389/223558905-be83f33b-b63b-44e3-89e2-743214b5901c.jpg"> 
+<br>
 
 <img width="700" alt="Conexión lector de tarjetas SD" src="https://user-images.githubusercontent.com/78717389/223558928-fc742a51-be3d-4b79-a00d-2e46e6136b13.jpg"> 
 </div>
@@ -40,14 +41,16 @@ Conexiones del sensor atmosférico y del lector de tarjetas µSD:
 
 **¿Por qué es adecuada la decisión de usar el protocolo I2C  para comunicar al sensor atmosférico y el protocolo SPI para comunicar al lector de tarjetas µSD?** 
 
-Principalmente se debe al número de pines del lector de tarjetas uSD y del sensor atmosférico. Para el caso del sensor se requiere el de **reloj** y el de **datos**, mientras que en el lector requiere el chip ```select``, ```MISO```, ```MOSI```y **reloj**. Además, el protocolo ``SPI```es el protocolo que más rápido envía bits, por lo que es más apropiado para el lector donde se requiere mayor velocidad de comunicación. 
+Principalmente se debe al número de pines del lector de tarjetas uSD y del sensor atmosférico. Para el caso del sensor se requiere el de **reloj** y el de **datos**, mientras que en el lector requiere el chip ```select```, ```MISO```, ```MOSI```y **reloj**. Además, el protocolo ```SPI```es el protocolo que más rápido envía bits, por lo que es más apropiado para el lector donde se requiere mayor velocidad de comunicación. 
 
 # Lector de tarjetas
 
 <div align="center">
 <img width="700" alt="Screen Shot 2023-03-07 at 15 30 56" src="https://user-images.githubusercontent.com/78717389/223561586-a994b31d-d3bb-495a-acbd-f3a421384ca3.jpeg"> 
+<br>
 
 https://user-images.githubusercontent.com/78717389/223560160-520bcaa3-c860-40df-b797-1ce1dedd132a.mp4 
+<br>
 
 <img width="700" alt="Screen Shot 2023-03-07 at 15 30 56" src="https://user-images.githubusercontent.com/78717389/223560295-fbbb9a14-aa60-48a2-9ad1-df1a80b62f01.png"> <br>
 </div>
