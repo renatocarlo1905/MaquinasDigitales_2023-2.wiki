@@ -50,7 +50,6 @@ Principalmente se debe al número de pines del lector de tarjetas uSD y del sens
 <br>
 
 https://user-images.githubusercontent.com/78717389/223560160-520bcaa3-c860-40df-b797-1ce1dedd132a.mp4 
-<br>
 
 <img width="700" alt="Screen Shot 2023-03-07 at 15 30 56" src="https://user-images.githubusercontent.com/78717389/223560295-fbbb9a14-aa60-48a2-9ad1-df1a80b62f01.png"> <br>
 </div>
