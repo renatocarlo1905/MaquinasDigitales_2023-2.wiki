@@ -8,7 +8,7 @@
 
 2. ¿Para qué queremos un sistema de archivos como ```SPIFFS```?
 
-Con un sistema SPIFFS podemos acceder a la memoria FLASH de la ESP32 (comunicándonos via SPI), lo cual puede ser muy util en caso de que queramos leer, escribir, crear o eliminar archivos con el propósito que busquemos. Hay gran cantidad de posibilidades para crear programas que usen SPIFFS, por ejemplo, podemos crear archivos de configuraciones que usen JSON para almacenar sus datos (contraseñas), podemos guardar datos permanentemente o bien, podríamos guardar archivos HTML o CSS para servicios web (actúa como servidor web).
+&nbsp Con un sistema SPIFFS podemos acceder a la memoria FLASH de la ESP32 (comunicándonos via SPI), lo cual puede ser muy util en caso de que queramos leer, escribir, crear o eliminar archivos con el propósito que busquemos. Hay gran cantidad de posibilidades para crear programas que usen SPIFFS, por ejemplo, podemos crear archivos de configuraciones que usen JSON para almacenar sus datos (contraseñas), podemos guardar datos permanentemente o bien, podríamos guardar archivos HTML o CSS para servicios web (actúa como servidor web).
 
 3. Captura de la extensión ```ESP32 Sketch Data upload``` instalada en Arduino IDE V1
 
@@ -18,7 +18,7 @@ Con un sistema SPIFFS podemos acceder a la memoria FLASH de la ESP32 (comunicán
 
 4. ¿Por qué no podemos instalar Sketch Data Upload en Arduino IDE V2?
 
-La razón es que el IDE 2.0 de Arduino no está construido en Java, por lo que no se pueden usar los plugins diseñados para el IDE 1. 
+&nbsp La razón es que el IDE 2.0 de Arduino no está construido en Java, por lo que no se pueden usar los plugins diseñados para el IDE 1. 
 
 5. Captura de las lecturas de los sensores imprimiéndose en el monitor serie con formato json, usando el programa ```json_serializer```
 
