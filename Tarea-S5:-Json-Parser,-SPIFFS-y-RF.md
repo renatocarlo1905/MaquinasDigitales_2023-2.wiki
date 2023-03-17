@@ -50,12 +50,33 @@ https://user-images.githubusercontent.com/78717389/226054648-ca2dfba1-1d4b-4c1d-
 
 3. Captura de la conexión al WiFi local con ESP32. Debe mostrarse el SSID y la IP asignada al ESP.
 
+<p align="center">
+<img width="700" alt="Screen Shot 2023-03-17 at 16 42 47" src="https://user-images.githubusercontent.com/78717389/226069579-1923fa10-d3c9-4067-9432-e29721fc77fc.png">
+</p>
+
 4. Captura de la prueba de Ping al ESP32 desde la terminal de la PC.
+
+<p align="center">
+<img width="700" alt="Screen Shot 2023-03-17 at 17 29 57" src="https://user-images.githubusercontent.com/78717389/226069590-e7f8a880-fa57-48cd-b974-55d0d30f1e1d.png">
+</p>
 
 5. Captura del archivo "Credentials.h".
 
+<p align="center">
+<img width="700" alt="Screen Shot 2023-03-17 at 17 30 57" src="https://user-images.githubusercontent.com/78717389/226069602-162a2ad2-5204-4a03-ad9c-3aa1bc9d401c.png">
+</p>
+
 6. Responder: ¿Podemos usar simultáneamente WiFi y Bluetooth con ESP32?
+
+Técnicamente no, ya que ESP32 sólo un módulo RF de 2.4 GHz, el cual se comparte con Bluetooth (BT & BLE) y Wi-Fi. Por lo que no se pueden recibir y transmitir datos vía Bluetooth y Wi-Fi al mismo tiempo (y viceversa). Lo que se puede hacer es alternar muy rápidamente entre ambos métodos, simulando (de manera limitada) dos módulos independientes.
 
 7. Responder: ¿Por qué creamos Credentials.h?
 
-8. Push con los programas "Bluetooth_logger" y "Conexion_WiFi". Advertencia: Si hay claves hardcodeadas, hay tabla.
+Principalmente para no hardcodear las passwords en el programa principal. Es preferible tener nuestras claves dentro de un archivo .h aparte, mejor aún encriptadas.
+
+8. Push con los programas ```Bluetooth_logger``` y ```Conexion_WiFi```. 
+
+<p align="center">
+<img width="700" alt="Screen Shot 2023-03-17 at 17 45 50" src="https://user-images.githubusercontent.com/78717389/226070440-fb747b8e-3c2b-45cf-8c18-da632b901788.png">
+</p>
+
