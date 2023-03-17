@@ -45,7 +45,7 @@ https://user-images.githubusercontent.com/78717389/226054648-ca2dfba1-1d4b-4c1d-
 2. Captura de pantalla de la recepción de lecturas de los sensores en la Terminal Bluetooth del celular.
 
 <p align="center">
-<img width="150" alt="Screen Shot 2023-03-16 at 16 16 58" src="https://user-images.githubusercontent.com/78717389/226052055-ad2bae8a-4cbb-4aae-bdb5-a9f85d1199ee.jpeg">
+<img width="150" alt="Screen Shot 2023-03-16 at 16 16 58" src="https://user-images.githubusercontent.com/78717389/226056482-c9a5ead5-a1bd-44ca-8c92-d97ab3ecad1c.jpeg">
 </p>
 
 3. Captura de la conexión al WiFi local con ESP32. Debe mostrarse el SSID y la IP asignada al ESP.
