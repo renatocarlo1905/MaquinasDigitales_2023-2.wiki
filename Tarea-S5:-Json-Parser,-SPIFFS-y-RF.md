@@ -37,13 +37,12 @@
 1. Video en donde se vea que el celular envíe y reciba caracteres desde y hacia el ESP, usando el programa de ejemplo de Bluetooth que usamos en clase. Se tiene que ver simultáneamente el uso de la app "Terminal Bluetooth" y el monitor serial de Arduino.
 
 <p align="center">
-https://user-images.githubusercontent.com/78717389/226051949-da394e0f-1ed6-4c8d-9068-2f9aaae40b33.mp4
 </p>
 
 2. Captura de pantalla de la recepción de lecturas de los sensores en la Terminal Bluetooth del celular.
 
 <p align="center">
-<img width="700" alt="Screen Shot 2023-03-16 at 16 16 58" src="https://user-images.githubusercontent.com/78717389/226052055-ad2bae8a-4cbb-4aae-bdb5-a9f85d1199ee.jpeg">
+<img width="300" alt="Screen Shot 2023-03-16 at 16 16 58" src="https://user-images.githubusercontent.com/78717389/226052055-ad2bae8a-4cbb-4aae-bdb5-a9f85d1199ee.jpeg">
 </p>
 
 3. Captura de la conexión al WiFi local con ESP32. Debe mostrarse el SSID y la IP asignada al ESP.
