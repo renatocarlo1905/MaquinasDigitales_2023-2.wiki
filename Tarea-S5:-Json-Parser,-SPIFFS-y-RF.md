@@ -60,7 +60,7 @@ https://user-images.githubusercontent.com/78717389/226054648-ca2dfba1-1d4b-4c1d-
 <img width="700" alt="Screen Shot 2023-03-17 at 17 29 57" src="https://user-images.githubusercontent.com/78717389/226069590-e7f8a880-fa57-48cd-b974-55d0d30f1e1d.png">
 </p>
 
-5. Captura del archivo "Credentials.h".
+5. Captura del archivo ```Credentials.h```.
 
 <p align="center">
 <img width="700" alt="Screen Shot 2023-03-17 at 17 30 57" src="https://user-images.githubusercontent.com/78717389/226069602-162a2ad2-5204-4a03-ad9c-3aa1bc9d401c.png">
