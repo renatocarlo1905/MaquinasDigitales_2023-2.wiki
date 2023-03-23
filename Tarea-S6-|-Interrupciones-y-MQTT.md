@@ -2,7 +2,11 @@
 
 1. Video del monitor serie mostrando el conteo de veces que se ha presionado el botón, usando el programa "IntButton". Se tiene que ver que se está presionando el botón.
 
+https://user-images.githubusercontent.com/78717389/227341121-64d3219a-243d-4982-a1b8-16635f2e80e8.mp4
+
 2. ¿Qué ventaja tienen las interrupciones contra el polling? ¿Por qué es más adecuado usarlas  para leer un botón?
+
+La principal ventaja es que
 
 3. Explicar qué es el rebote del botón (bouncig) y explicar sus técnicas de mitigación: Por software y por hardware.
 (Opcional) Responder: ¿Cuál es la duración máxima default de una función que se invoca por interrupción en ESP32? ¿Se puede usar un Serial.println() dentro de un ISR?
