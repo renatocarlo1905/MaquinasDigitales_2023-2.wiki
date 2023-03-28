@@ -1,6 +1,6 @@
 # Interrupciones
 
-1. ** Video del monitor serie mostrando el conteo de veces que se ha presionado el botón, usando el programa "IntButton". Se tiene que ver que se está presionando el botón.**
+1. **Video del monitor serie mostrando el conteo de veces que se ha presionado el botón, usando el programa "IntButton". Se tiene que ver que se está presionando el botón. **
 
 <p align="center">
 https://user-images.githubusercontent.com/78717389/227341121-64d3219a-243d-4982-a1b8-16635f2e80e8.mp4
