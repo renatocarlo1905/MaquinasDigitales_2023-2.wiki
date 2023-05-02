@@ -49,10 +49,30 @@ No conectó al servidor porque no tenía la herramienta instalada :(
 
 2. **Captura del objeto Axolote_{tu_nombre} en la consola de administración de IoT Core.**
 
+<p align="center">
+<img width="700" alt="Screenshot 2023-05-02 at 17 14 43" src="https://user-images.githubusercontent.com/78717389/235804975-3795e75a-0c39-49ae-926d-b6b3d52ce40d.png">
+</p>
+
 3. **Captura de la terminal serie donde se muestre que el ESP envía lecturas al servidor MQTT.**
+
+<p align="center">
+<img width="700" alt="Screenshot 2023-05-02 at 17 17 27" src="https://user-images.githubusercontent.com/78717389/235805239-559b2e60-d76e-41bf-a220-49ad7405e650.png">
+</p>
 
 4. **Captura del cliente de prueba de IoT Core leyendo los mensajes que llegan al servidor MQTT.**
 
+<p align="center">
+<img width="700" alt="Screenshot 2023-05-02 at 17 14 43" src="https://user-images.githubusercontent.com/78717389/235800550-e0240fe6-9536-44f2-b631-65aaefc94cd4.png">
+</p>
+
 5. **Video que muestre que se envía un mensaje desde el cliente de prueba hacia el tópico al que está suscrito el ESP. En la terminal serial debe verse que el ESP recibe el mensaje y lo despliega. **
 
+<p align="center">
+https://user-images.githubusercontent.com/78717389/235805189-766a5b0d-e2d0-4c01-85b8-bf793c075981.mp4
+</p>
+
 6. **Push con el programa ```aws_mqtt```.**
+
+<p align="center">
+<img width="700" alt="Screenshot 2023-05-02 at 17 16 04" src="https://user-images.githubusercontent.com/78717389/235805119-6ef94577-eb2a-46be-9528-85e0685e3a8a.png">
+</p>
