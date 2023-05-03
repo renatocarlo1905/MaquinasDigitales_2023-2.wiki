@@ -13,7 +13,7 @@ Hace unas semanas utilizamos la función ```analogRead()```, la cual convierte l
 
 # Timestream
 
-1. **Captura de la tabla ``Axolote_Carlo``` en Timestream.**
+1. **Captura de la tabla ```Axolote_Carlo``` en Timestream.**
 
 2. **Captura de la regla de redireccionamiento  de mensajes MQTT ``Axolote_Carlo``` en la consola de administración de AWS.**
 
