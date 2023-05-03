@@ -15,7 +15,7 @@ Hace unas semanas utilizamos la función ```analogRead()```, la cual convierte l
 
 1. **Captura de la tabla ```Axolote_Carlo``` en Timestream.**
 
-2. **Captura de la regla de redireccionamiento  de mensajes MQTT ``Axolote_Carlo``` en la consola de administración de AWS.**
+2. **Captura de la regla de redireccionamiento  de mensajes MQTT ```Axolote_Carlo``` en la consola de administración de AWS.**
 
 3. **Explicar la función de los elementos de las declaraciones SQL: 1) SELECT 2)FROM y 3) WHERE.**
 
